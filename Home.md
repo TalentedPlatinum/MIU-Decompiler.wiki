@@ -10,3 +10,5 @@
 >   - DTX1/5 Settings included
 
 > Add "Fill01-D Med" Material to Unlisted Materials
+
+> Automatically change Directional light to Mixed instead of Realtime
