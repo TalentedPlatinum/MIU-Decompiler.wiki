@@ -12,3 +12,5 @@
 > Add "Fill01-D Med" Material to Unlisted Materials
 
 > Automatically change Directional light to Mixed instead of Realtime
+
+> SkyBox ID Number being reported back in the MIU Decompiler window alongside all other .level information
